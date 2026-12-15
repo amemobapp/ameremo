@@ -1,5 +1,6 @@
 import { NextRequest, NextResponse } from 'next/server';
 import { prisma } from '@/lib/prisma';
+import { DEFAULT_STORES } from '@/lib/fetch-reviews';
 
 export const dynamic = 'force-dynamic';
 
@@ -13,6 +14,22 @@ export async function GET(request: NextRequest) {
     const granularity = searchParams.get('granularity') || 'DAY';
 
     console.log('Dashboard API called with:', { storeIds, brand, startDate, endDate, granularity });
+
+    // Add newly configured stores to databases that were seeded before they were added.
+    const existingStores = await prisma.store.findMany({ select: { name: true } });
+    const existingStoreNames = new Set(existingStores.map((store) => store.name));
+    const missingStores = DEFAULT_STORES.filter((store) => !existingStoreNames.has(store.name));
+    if (missingStores.length > 0) {
+      await prisma.store.createMany({
+        data: missingStores.map((store) => ({
+          name: store.name,
+          type: store.type,
+          brand: store.brand,
+          googleMapsUrl: store.googleMapsUrl,
+          placeId: store.placeId,
+        })),
+      });
+    }
 
     // Build where clause
     const where: any = {};
