@@ -8,6 +8,7 @@
 | アメモバ 名古屋大須店 | ChIJHYp3Shd3A2ARONqCexsG5ew | https://www.google.com/maps/place/?q=place_id:ChIJHYp3Shd3A2ARONqCexsG5ew |
 | アメモバ 新宿東南口店 | ChIJa8SgWUWNGGARl2Fnx36y2JU | https://www.google.com/maps/place/?q=place_id:ChIJa8SgWUWNGGARl2Fnx36y2JU |
 | アメモバ 大宮マルイ店 | ChIJn-qyhX6dGGARAFfE-Mv4UOU | https://www.google.com/maps/place/?q=place_id:ChIJn-qyhX6dGGARAFfE-Mv4UOU |
+| アメモバ 沖縄那覇店 | ChIJRSxiCDBp5TQRdPocPE5kLuM | https://maps.app.goo.gl/JcTJShguWVvebGmF6 |
 
 
 
@@ -54,6 +55,7 @@ https://maps.app.goo.gl/CgynoAtxgwVYP3UR9
 | `store=ame-nagoya` | アメモバ 名古屋大須店 |
 | `store=ame-shinjuku` | アメモバ 新宿東南口店 |
 | `store=ame-omiya` | アメモバ 大宮マルイ店 |
+| `store=ame-okinawa` | アメモバ 沖縄那覇店 |
 | `store=saku-akiba` | サクモバ 秋葉原店 |
 | `store=saku-shinjuku` | サクモバ 新宿西口店 |
 | `store=saku-nagoya` | サクモバ 名古屋大須店 |

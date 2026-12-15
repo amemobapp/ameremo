@@ -9,6 +9,7 @@ export const STORE_SLUG_TO_NAME: Record<string, string> = {
   'ame-nagoya': 'アメモバ 名古屋大須店',
   'ame-shinjuku': 'アメモバ 新宿東南口店',
   'ame-omiya': 'アメモバ 大宮マルイ店',
+  'ame-okinawa': 'アメモバ 沖縄那覇店',
   'saku-akiba': 'サクモバ 秋葉原店',
   'saku-shinjuku': 'サクモバ 新宿西口店',
   'saku-nagoya': 'サクモバ 名古屋大須店',
