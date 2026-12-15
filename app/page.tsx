@@ -125,7 +125,7 @@ function HomePageContent() {
   const [granularity, setGranularity] = useState<'DAY' | 'WEEK' | 'MONTH'>('DAY');
   const [sortBy, setSortBy] = useState<'newest' | 'oldest' | 'rating-high' | 'rating-low'>('newest');
   const [currentPage, setCurrentPage] = useState(1);
-  const [headerHeight, setHeaderHeight] = useState(240); // Default padding
+  const [headerHeight, setHeaderHeight] = useState(88); // Compact header plus content spacing
   const [reviewPopup, setReviewPopup] = useState<{
     storeId: string;
     storeName: string;
